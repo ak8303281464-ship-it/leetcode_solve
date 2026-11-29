@@ -328,6 +328,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1267-count-servers-that-communicate](https://github.com/ak8303281464-ship-it/leetcode_solve/tree/master/1267-count-servers-that-communicate) |
+| [2076-process-restricted-friend-requests](https://github.com/ak8303281464-ship-it/leetcode_solve/tree/master/2076-process-restricted-friend-requests) |
 ## Matrix
 |  |
 | ------- |
@@ -371,4 +372,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3411-maximum-subarray-with-equal-products](https://github.com/ak8303281464-ship-it/leetcode_solve/tree/master/3411-maximum-subarray-with-equal-products) |
+## Graph Theory
+|  |
+| ------- |
+| [2076-process-restricted-friend-requests](https://github.com/ak8303281464-ship-it/leetcode_solve/tree/master/2076-process-restricted-friend-requests) |
 <!---LeetCode Topics End-->
